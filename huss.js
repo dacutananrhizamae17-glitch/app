@@ -1,5 +1,3 @@
-//mco
-//bsit 3a
 
 const SCHOOL_NAME = "Northwest Samar State University";
 const CLASS_ROOM = "Room 301";
@@ -24,7 +22,7 @@ let selectedStudent = "Rhiza mae dacutanan";
 let isSyncComplete = false;
 let warningMessage = "None";
 
-const morningClass = ["Sarah", "Mae", "Cheska"];
+const morningClass = ["jmhe", "fatima", "jessa"];
 const afternoonClass = ["Marian", "Emma"];
 
 const defaultConfig = { theme: "light", autoSave: true };

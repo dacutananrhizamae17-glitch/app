@@ -18,7 +18,7 @@ let attendanceRate = 0;
 let finalScore = BASE_GRADE;
 let systemStatus = "Initializing";
 let activeDate = "2026-03-20";
-let selectedStudent = "Janna Ostulano";
+let selectedStudent = "Rhiza mae dacutanan";
 let isSyncComplete = false;
 let warningMessage = "None";
 

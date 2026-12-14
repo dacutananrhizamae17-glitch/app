@@ -23,7 +23,7 @@ let isSyncComplete = false;
 let warningMessage = "None";
 
 const morningClass = ["jmhe", "fatima", "jessa"];
-const afternoonClass = ["Marian", "Emma"];
+const afternoonClass = ["glyza", "L&C"];
 
 const defaultConfig = { theme: "light", autoSave: true };
 const userConfig = { theme: "dark", language: "en" };
